@@ -7,12 +7,13 @@ Study materials are often copied between lecturers and courses, so updates get l
 Python, JavaScript, HTML, CSS, Marp, Docker (for OS compatibility)
 Project management: GitHub (Issues, Project board)
 
-## Overview
-* Team and roles
-* Requirements
-* Sprint Log
-* Decisions
-* Notes
+**Navigation**
+
+- [Home](Home)
+- [Team and Roles](Team-and-Roles)
+- [Requirements](Requirements)
+- [Sprint Log](Sprint-Log)
+- [Decisions](Decisions)
 
 ## Current status
 Sprint 2: assigning roles to team members, specifying requirements and creating epics, user stories and definition of done
