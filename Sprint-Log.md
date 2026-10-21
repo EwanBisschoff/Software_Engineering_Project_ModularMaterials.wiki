@@ -2,9 +2,12 @@
 
 ## Sprint 1 (15.09.2026-30.09.2026)
 **Goal:** Set up the project foundations.
+
+***
+
 **Decisions**
 
-- Choosing the GUI path
+- Choosing the GUI path:
 We decided to go with the GUI integration since this also allows people with less technical knowledge to use this tool
 
 - Tech stack: Python, JavaScript, HTML, CSS, Docker
