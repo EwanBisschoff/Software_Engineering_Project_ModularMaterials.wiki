@@ -19,6 +19,9 @@ Docker ensures the same results on all operating system
 
 ## Sprint 2 (30.09.2026-21.10.2026)
 **Goal:** Define roles and requirements.
+
+***
+
 **Decisions**
 - Roles assigned (see Team and Roles)
 - Requirements, Epics, User Stories and Definition of Done written and
