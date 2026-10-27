@@ -1,4 +1,4 @@
-Im Ordner "Marp Vorlage von Rea" liegen alle Vorlagen, die wir von Fr Rea Sutter erhalten haben.
+**# Im Ordner "Marp Vorlage von Rea" liegen alle Vorlagen, die wir von Fr Rea Sutter erhalten haben.**
 
 Hier noch die Dokumentation vom Marp-Team: 
 
