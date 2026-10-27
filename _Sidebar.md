@@ -5,4 +5,4 @@
 - [Requirements](Requirements)
 - [Sprint Log](Sprint-Log)
 - [Decisions](Decisions)
-- [Vorlage Marp](Vorlage Marp)
+- [Vorlage Marp](Vorlage)
