@@ -3,7 +3,7 @@ For our project, we decided that our roles are not fixed. Roles can change by sp
 Sprint 1/2:
 Name      | Role
 
-Fatma     | Requirements Engineer, Tester
-Ewan      | Developer, DevOps Engineer
-Daniela   | Project Manager, Developer
-Aylin     | Requirements Engineer, Software Designer
+Fatma     | Requirements Engineer, Tester |
+Ewan      | Developer, DevOps Engineer |
+Daniela   | Project Manager, Developer |
+Aylin     | Requirements Engineer, Software Designer |
