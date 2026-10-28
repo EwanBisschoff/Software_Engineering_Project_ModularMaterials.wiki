@@ -15,3 +15,9 @@
 **Decision:** GitHub
 **Reason:** Code, issues, user stories, project board and wiki are in one place, so we can see everything relevant to the project at a glance. We also don't have to switch between tools or keep two systems in sync.
 **Consequence:** Epics and story points are not built-in concepts in GitHub, so we model them with labels (`E1`, `sp-5`) and milestones (one per sprint).
+
+## Using an individual Dockerfile
+**Alternatives:** Using an already existing image
+**Decision:** Creating an own dockerfile
+**Reason:** There is no existing image for all of our needs
+**Consequence:** Dockerfile created
