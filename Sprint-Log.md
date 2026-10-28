@@ -28,3 +28,10 @@ Docker ensures the same results on all operating system
   added to the GitHub project board
 **Open points**
 - [ ] Scrum Master still missing
+
+## sprint 3 (21.10.2026-)
+**Goal:** get started on coding and setting up the project
+
+***
+**Decisions**
+- Created a Dockerfile
