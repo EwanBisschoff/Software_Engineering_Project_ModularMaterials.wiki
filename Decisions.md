@@ -30,9 +30,9 @@
 * Alternatives: using os - outdated
 * Reason: Support different operating systems and protect existing content.
 * Consequence: More reliable file handling; duplicate filenames require a new name.
-* **Decision:** using UUID for no name modules
+* **Decision:** using UUID for no name modules **TBD with REA**
 * Alternative: random numbers generator (random int)
 * Reason: UUID is less collision prone
-* Consequence: could create lots of randomly named modules from professors - **TBD with REA**
+* Consequence: could create lots of randomly named modules from professors
 
 
