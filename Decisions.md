@@ -24,15 +24,15 @@
 
 * ## Decisions in create_modules.py
 * **Decision:** using standard python libraries
-* **Reason:** no pip installs needed
-* **Consequence:** easy use for everybody
+* Reason: no pip installs needed
+* Consequence: easy use for everybody
 * **Decision:** Use pathlib for file paths and prevent overwriting existing modules.
-* **Alternatives:** using os - outdated
-* **Reason:** Support different operating systems and protect existing content.
-* **Consequence:** More reliable file handling; duplicate filenames require a new name.
+* Alternatives: using os - outdated
+* Reason: Support different operating systems and protect existing content.
+* Consequence: More reliable file handling; duplicate filenames require a new name.
 * **Decision:** using UUID for no name modules
-* **Alternative: **random numbers generator (random int)
-* **Reason:** UUID is less collision prone
-* **Consequence:** could create lots of randomly named modules from professors - TBD with REA
+* Alternative: random numbers generator (random int)
+* Reason: UUID is less collision prone
+* Consequence: could create lots of randomly named modules from professors - **TBD with REA**
 
 
