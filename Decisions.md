@@ -35,4 +35,14 @@
 * Reason: UUID is less collision prone
 * Consequence: could create lots of randomly named modules from professors
 
+## PDF generation from course manifest – US-2.1
+
+**Alternatives:** Manually combine Markdown files and generate the PDF separately.
+
+**Decision:** Use a YAML course manifest and a Python script (`build_course.py`) to automatically generate the course PDF.
+
+**Reason:** The manifest defines which Markdown modules belong to a course and in which order. The script reads the manifest, combines the selected modules and uses Marp via Docker to generate the PDF.
+
+**Consequence:** Courses can be generated automatically from reusable Markdown modules. The generated PDF is stored in the `output` folder.
+
 
