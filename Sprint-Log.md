@@ -27,4 +27,4 @@ Docker ensures the same results on all operating system
 **Decisions**
 - Created a Dockerfile
 
-## Sprint 2(11.11.2026-)
+## Sprint 2 (11.11.2026-)
