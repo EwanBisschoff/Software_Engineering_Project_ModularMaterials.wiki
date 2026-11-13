@@ -24,6 +24,7 @@ Docker ensures the same results on all operating system
 ***
 ## Sprint 1 (21.10.2026-11.11.2026)
 **Goal:** Get started with the project, set up docker environment, write first scripts
+**
 **Decisions**
 - Created a Dockerfile
 
