@@ -16,7 +16,7 @@ Project management: GitHub (Issues, Project board)
 - [Decisions](Decisions)
 
 ## Current status
-Sprint 2: assigning roles to team members, specifying requirements and creating epics, user stories and definition of done
+Sprint 2: Continuing with the project (writing scripts)
 
 ## Open questions
 [] team: rules on answering messages, rules on dealing with (interpersonal) problems
