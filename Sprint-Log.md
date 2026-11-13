@@ -22,5 +22,6 @@ Docker ensures the same results on all operating system
   added to the GitHub project board
 
 ***
+** Sprint 1(21.10.2026-11.11.2026)
 **Decisions**
 - Created a Dockerfile
