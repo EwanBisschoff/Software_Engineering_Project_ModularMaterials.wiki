@@ -1,7 +1,7 @@
 # Sprint Log
 
-## Sprint 1 (15.09.2026-30.09.2026)
-**Goal:** Set up the project foundations.
+## Sprint 0 (15.09.2026-21.10.2026)
+**Goal:** Set up the project foundations, define roles and requirements.
 
 ***
 
@@ -17,20 +17,9 @@ Docker ensures the same results on all operating system
 
 - Project management tool: GitHub (code, issues and board in one place)
 
-## Sprint 2 (30.09.2026-21.10.2026)
-**Goal:** Define roles and requirements.
-
-***
-
-**Decisions**
 - Roles assigned (see Team and Roles)
 - Requirements, Epics, User Stories and Definition of Done written and
   added to the GitHub project board
-**Open points**
-- [ ] Scrum Master still missing
-
-## sprint 3 (21.10.2026-)
-**Goal:** get started on coding and setting up the project
 
 ***
 **Decisions**
