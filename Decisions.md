@@ -1,5 +1,5 @@
 ## GUI instead of Git integration
-**Options:** The project description allows a GUI or Git versioning
+**Alternatives:** Implementing a Git integration
 
 **Decision:** GUI
 
