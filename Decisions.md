@@ -1,7 +1,10 @@
 ## GUI instead of Git integration
 **Options:** The project description allows a GUI or Git versioning
+
 **Decision:** GUI
+
 **Reason:** Lecturers can use the tool without knowing Git or the command line
+
 **Consequence:** Advanced Git features (affected-course detection, version pinning) are not implemented
 
 ## Docker for the toolchain
