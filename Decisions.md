@@ -58,3 +58,15 @@
 **Consequence:** Courses can be generated automatically from reusable Markdown modules. The generated PDF is stored in the `output` folder.
 
 
+## FHTW Theme and Layout – US-3.1 / US-3.2
+
+**Decision:** Use an FHTW-style theme for the generated study materials and support reusable layout classes.
+
+**Reason:** The generated PDFs should have a consistent FHTW design and support different layouts.
+
+**Implementation:**
+- Added FHTW image/logo
+- Added automatic page numbers
+- Added automatic "All Titles" overview
+- Added two-column layout using the `.columns` CSS class
+- Tested PDF generation successfully with Marp
