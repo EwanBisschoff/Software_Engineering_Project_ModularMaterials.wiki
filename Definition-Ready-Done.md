@@ -11,13 +11,14 @@ A User Story is Ready for implementation when:
 1. The story can be implemented and reviewed within one sprint.
 1. Technical feasibility and the main implementation approach have been discussed.
 1. Test cases or test scenarios can be derived from the Acceptance Criteria.
+
 US-1.1 example
 US-1.1 is Ready because:
 
 The role, goal, benefit, and acceptance criteria are specified.
 The required metadata and module location are clear.
 It is known that a template or generator must be created.
-The scope, priority, Epic, and Story Points are assigned.
+The scope, priority and Epic, are assigned.
 
 
 ## Definition of Done (DoD)
@@ -33,6 +34,7 @@ A User Story is Done when:
 1. The Pull Request is merged into the default branch.
 1. The Requirements Engineer confirms that the implementation meets the Acceptance Criteria.
 1. The implemented feature has been demonstrated to the team.
+
 US-1.1 example
 US-1.1 is Done when:
 
