@@ -2,7 +2,7 @@
 
 - [Home](Home)
 - [Team and Roles](Team-and-Roles)
-- [Guide for Course Authors](Guide for Course Authors)
+- [Guide for Course Authors](Guide-for-Course-Authors)
 - [Requirements](Requirements)
 - [Sprint Log](Sprint-Log)
 - [Decisions](Decisions)
