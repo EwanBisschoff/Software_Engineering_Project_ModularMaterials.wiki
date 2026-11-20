@@ -2,10 +2,10 @@ The requirements where collected by the team in serveral meetings with the clien
 
 # 1. Project Idea and Scope
 The project “Modularised Materials Creation” aims to provide a single source of truth for modular study materials. Study materials are stored as Markdown modules and can be reused and combined to generate PDFs with Marp. Formatting is handled with CSS and can be adapted to FHTW CI guidelines.
-*  • Technologies/topics named in the project description: scripting (Python or another language), Markdown, CSS and Git/GUI.
-*     • The project can focus on either a GUI or Git integration; the team selected the GUI path.
-*     • GitHub is still used for source code, issues, backlog items, sprints and project management.
-*     • The goal is a suite of scripts that streamlines the creation and reuse of study materials.
+*Technologies/topics named in the project description: scripting (Python or another language), Markdown, CSS and Git/GUI.
+*The project can focus on either a GUI or Git integration; the team selected the GUI path.
+*GitHub is still used for source code, issues, backlog items, sprints and project management.
+*The goal is a suite of scripts that streamlines the creation and reuse of study materials.
 
 # 2. Requirements
 2.1 Content and PDF Generation
