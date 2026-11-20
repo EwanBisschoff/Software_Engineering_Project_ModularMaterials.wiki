@@ -81,7 +81,7 @@ Markdown modules → course/YAML manifest → Python build script → combined M
 - Marp provides Markdown-to-PDF generation.
 - The GUI path is intended to make the workflow usable for less technical lecturers.
 ### 6. Definition of Ready (DoR)
-DoR is listed as required Wiki documentation in the provided project notes. No separate, final DoR checklist was supplied in the materials used for this document.
+DoR is listed as required Wiki documentation in the provided project notes. No separate, final DoR checklist was supplied in the materials used for this document. (added in wiki)
 ### 7. Definition of Done (DoD)
-DoD is listed as required Wiki documentation in the provided project notes. No separate, final DoD checklist was supplied in the materials used for this document.
+DoD is listed as required Wiki documentation in the provided project notes. No separate, final DoD checklist was supplied in the materials used for this document. (added in wiki)
 
