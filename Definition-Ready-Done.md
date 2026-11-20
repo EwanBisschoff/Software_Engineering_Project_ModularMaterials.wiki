@@ -1,16 +1,16 @@
 ## Definition of Ready (DoR)
 A User Story is Ready for implementation when:
 
-The story is written in the format: “As a [role], I want [goal], so that [benefit].”
-The goal and expected benefit are clearly understandable.
-Acceptance Criteria describe observable and testable results.
-A Developer, Requirements Engineer, and Tester agree on the scope.
-Story type, Epic, priority, Story Points, milestone, and suggested owner are defined.
-Required dependencies or related issues are identified and available.
-Existing or required assets, templates, interfaces, and documentation are known.
-The story can be implemented and reviewed within one sprint.
-Technical feasibility and the main implementation approach have been discussed.
-Test cases or test scenarios can be derived from the Acceptance Criteria.
+1. The story is written in the format: “As a [role], I want [goal], so that [benefit].”
+1. The goal and expected benefit are clearly understandable.
+1. Acceptance Criteria describe observable and testable results.
+1. A Developer, Requirements Engineer, and Tester agree on the scope.
+1. Story type, Epic, priority, Story Points, milestone, and suggested owner are defined.
+1. Required dependencies or related issues are identified and available.
+1. Existing or required assets, templates, interfaces, and documentation are known.
+1. The story can be implemented and reviewed within one sprint.
+1. Technical feasibility and the main implementation approach have been discussed.
+1. Test cases or test scenarios can be derived from the Acceptance Criteria.
 US-1.1 example
 US-1.1 is Ready because:
 
@@ -23,16 +23,16 @@ The scope, priority, Epic, and Story Points are assigned.
 ## Definition of Done (DoD)
 A User Story is Done when:
 
-The implementation satisfies every Acceptance Criterion.
-The implementation is complete for the relevant Epic and Sprint.
-The code follows the repository conventions and has been reviewed by another member of the team.
-The documentation is updated when functionality or usage changes.
-Generated files and personal data are not committed unless required.
-Required source files, dependencies, and configuration are committed to Git.
-No known high-priority defects remain in the implemented scope.
-The Pull Request is merged into the default branch.
-The Requirements Engineer confirms that the implementation meets the Acceptance Criteria.
-The implemented feature has been demonstrated to the team or Product Owner.
+1. The implementation satisfies every Acceptance Criterion.
+1. The implementation is complete for the relevant Epic and Sprint.
+1. The code follows the repository conventions and has been reviewed by another member of the team.
+1. The documentation is updated when functionality or usage changes.
+1. Generated files and personal data are not committed unless required.
+1. Required source files, dependencies, and configuration are committed to Git.
+1. No known high-priority defects remain in the implemented scope.
+1. The Pull Request is merged into the default branch.
+1. The Requirements Engineer confirms that the implementation meets the Acceptance Criteria.
+1. The implemented feature has been demonstrated to the team.
 US-1.1 example
 US-1.1 is Done when:
 
