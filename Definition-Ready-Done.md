@@ -4,8 +4,8 @@ A User Story is Ready for implementation when:
 1. The story is written in the format: “As a [role], I want [goal], so that [benefit].”
 1. The goal and expected benefit are clearly understandable.
 1. Acceptance Criteria describe observable and testable results.
-1. A Developer, Requirements Engineer, and Tester agree on the scope.
-1. Story type, Epic, priority, Story Points, milestone, and suggested owner are defined.
+1. The team agrees on the scope.
+1. Story type, Epic and priority are defined.
 1. Required dependencies or related issues are identified and available.
 1. Existing or required assets, templates, interfaces, and documentation are known.
 1. The story can be implemented and reviewed within one sprint.
