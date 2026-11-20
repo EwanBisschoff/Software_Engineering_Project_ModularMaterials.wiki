@@ -1,7 +1,7 @@
 Dokumentation by Fatma
 
 # Modular Materials — Project Documentation
-Consolidated only from the provided project files, screenshots and text notes.
+Consolidated from the provided project files, our meeting notes with client Rea Sutter, interal screenshots and notes.
 ## 1. Project Idea and Scope
 The project “Modularised Materials Creation” aims to provide a single source of truth for modular study materials. Study materials are stored as Markdown modules and can be reused and combined to generate PDFs with Marp. Formatting is handled with CSS and can be adapted to FHTW CI guidelines.
 - Technologies/topics named in the project description: scripting (Python or another language), Markdown, CSS and Git/GUI.
