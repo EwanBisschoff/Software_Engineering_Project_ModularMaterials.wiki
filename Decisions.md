@@ -71,8 +71,6 @@
 - Added two-column layout using the `.columns` CSS class
 - Tested PDF generation successfully with Marp
 
----
-
 ## Decisions in UI Server
 
 **Decision:** Use only Python standard libraries for the UI server (`http.server` + HTML rendering).
@@ -107,5 +105,3 @@
 - Alternatives: Local Python/Node setup per user machine.
 - Reason: Consistent cross-platform behavior and simpler onboarding.
 - Consequence: Docker is mandatory, and first build can take longer.
-
----
