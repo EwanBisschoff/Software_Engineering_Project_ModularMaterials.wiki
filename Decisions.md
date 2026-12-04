@@ -70,3 +70,34 @@
 - Added automatic "All Titles" overview
 - Added two-column layout using the `.columns` CSS class
 - Tested PDF generation successfully with Marp
+
+
+## Decisions in UI Server
+
+- **Decision:** Use only Python standard libraries for the UI server (`http.server` + HTML rendering).
+- **Alternatives:** Flask, FastAPI, or another web framework.
+- **Reason:** No extra pip installs are required for users in Docker-first usage.
+- **Consequence:** Easy setup and low maintenance, but fewer framework features.
+
+- **Decision:** Keep the UI as a thin layer on top of existing scripts (`create_module.py`, `import_module.py`, `compose_course.py`, `build_course.py`).
+- **Alternatives:** Re-implement script logic directly in the UI backend.
+- **Reason:** Avoid duplicated logic and keep CLI and UI behavior consistent.
+- **Consequence:** More reliable behavior, but the UI depends on stable script interfaces.
+
+- **Decision:** Use a three-column layout:
+- Left: action list
+- Center: one form shown per selected action
+- Right: live lists of available modules and courses
+- **Alternatives:** Show all forms at once on one page.
+- **Reason:** Better focus, less visual clutter, and faster navigation.
+- **Consequence:** Cleaner UX, but requires small client-side JavaScript for panel switching.
+
+- **Decision:** Read module and course files dynamically on each page render.
+- **Alternatives:** Static list or cached list.
+- **Reason:** Always reflects current repository state without manual sync.
+- **Consequence:** Slight overhead per request, acceptable for local usage.
+
+- **Decision:** Docker-first UI operation for Windows and Linux.
+- **Alternatives:** Local Python/Node setup per user machine.
+- **Reason:** Consistent cross-platform behavior and simpler onboarding.
+- **Consequence:** Docker is mandatory, and first build can take longer.
