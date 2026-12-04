@@ -94,7 +94,7 @@
 - Reason: Better focus, less visual clutter, and faster navigation.
 - Consequence: Cleaner UX, but requires small client-side JavaScript for panel switching.
 
-**Decision:** Read module and course files dynamically on each page render.
+**Decision:** Read module and course files dynamically on each page render. *TBD with Rea*
 
 - Alternatives: Static list or cached list.
 - Reason: Always reflects current repository state without manual sync.
