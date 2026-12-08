@@ -57,100 +57,26 @@
 
 **Consequence:** Courses can be generated automatically from reusable Markdown modules. The generated PDF is stored in the `output` folder.
 
+## Decision for FHTW Theme and Layout Classes
 
-# FHTW Theme and Layout Classes
+**Decision:** Use a central FHTW theme in `Theme/your.css` for the generated Marp slides.
 
-## US-3.1 – FHTW Theme
+- Alternatives: Style each Markdown module separately.
+- Reason: A central CSS theme keeps the design consistent and avoids repeating styling in every module.
+- Consequence: All generated slides can automatically use the same FHTW design, including the cover slide, footer and page numbers.
 
-The FHTW theme is implemented in `Theme/your.css`.
+**Decision:** Use reusable CSS classes for different slide layouts.
 
-Implemented features:
-- FHTW cover slide with background image and logo
-- Consistent styling for all slides
-- Automatic page numbers
-- Footer with course information
-- Line above the footer
-- PDF styling with Marp
+- Alternatives: Create every slide layout manually.
+- Reason: Reusable classes make it easier to create different slide types without CSS knowledge.
+- Consequence: The project provides reusable layouts for chapter slides, two-column slides, code examples and exercises.
 
-The first slide uses the FHTW cover design. The other slides use a white background with page numbers and a footer.
+**Decision:** Use a full FHTW cover design only on the title slide.
 
-## US-3.2 – Layout Classes
+- Alternatives: Display the FHTW background image on every slide.
+- Reason: The full background works well as a cover, while normal slides should remain simple and readable.
+- Consequence: The first slide uses the FHTW background image and logo, while the following slides use a white background with footer and page numbers.
 
-Reusable layout classes were implemented to make different slide types easier to create.
-
-Implemented layouts:
-- Chapter layout
-- Two-column layout
-- Code layout
-- Exercise layout
-
-### Chapter Layout
-
-Used to separate important sections of the presentation.
-
-Example:
-
-<!-- _class: chapter -->
-
-# Main Content
-
-### Two-Column Layout
-
-Used to display content in two columns.
-
-Example:
-
-<div class="columns">
-<div>
-
-- First column
-- More content
-- Another point
-
-</div>
-
-<div>
-
-- Second column
-- More content
-- Another point
-
-</div>
-</div>
-
-### Code Layout
-
-Used to display source code clearly.
-
-Example:
-
-<!-- _class: code -->
-
-# Code Example
-
-### Exercise Layout
-
-Used to highlight exercises and tasks.
-
-Example:
-
-<!-- _class: exercise -->
-
-# Exercise
-
-- Create a simple Java class.
-- Add a main method.
-- Print "Hello World".
-
-## PDF Generation
-
-The course PDF can be generated with:
-
-`py Scripts/build_course.py Courses/software-engineering.yml`
-
-The generated PDF is stored in the `output` folder.
-
-The layouts and FHTW theme were tested successfully in the generated PDF.
 ## Decisions in UI Server
 
 **Decision:** Use only Python standard libraries for the UI server (`http.server` + HTML rendering).
