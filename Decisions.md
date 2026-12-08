@@ -58,19 +58,99 @@
 **Consequence:** Courses can be generated automatically from reusable Markdown modules. The generated PDF is stored in the `output` folder.
 
 
-## FHTW Theme and Layout – US-3.1 / US-3.2
+# FHTW Theme and Layout Classes
 
-**Decision:** Use an FHTW-style theme for the generated study materials and support reusable layout classes.
+## US-3.1 – FHTW Theme
 
-**Reason:** The generated PDFs should have a consistent FHTW design and support different layouts.
+The FHTW theme is implemented in `Theme/your.css`.
 
-**Implementation:**
-- Added FHTW image/logo
-- Added automatic page numbers
-- Added automatic "All Titles" overview
-- Added two-column layout using the `.columns` CSS class
-- Tested PDF generation successfully with Marp
+Implemented features:
+- FHTW cover slide with background image and logo
+- Consistent styling for all slides
+- Automatic page numbers
+- Footer with course information
+- Line above the footer
+- PDF styling with Marp
 
+The first slide uses the FHTW cover design. The other slides use a white background with page numbers and a footer.
+
+## US-3.2 – Layout Classes
+
+Reusable layout classes were implemented to make different slide types easier to create.
+
+Implemented layouts:
+- Chapter layout
+- Two-column layout
+- Code layout
+- Exercise layout
+
+### Chapter Layout
+
+Used to separate important sections of the presentation.
+
+Example:
+
+<!-- _class: chapter -->
+
+# Main Content
+
+### Two-Column Layout
+
+Used to display content in two columns.
+
+Example:
+
+<div class="columns">
+<div>
+
+- First column
+- More content
+- Another point
+
+</div>
+
+<div>
+
+- Second column
+- More content
+- Another point
+
+</div>
+</div>
+
+### Code Layout
+
+Used to display source code clearly.
+
+Example:
+
+<!-- _class: code -->
+
+# Code Example
+
+### Exercise Layout
+
+Used to highlight exercises and tasks.
+
+Example:
+
+<!-- _class: exercise -->
+
+# Exercise
+
+- Create a simple Java class.
+- Add a main method.
+- Print "Hello World".
+
+## PDF Generation
+
+The course PDF can be generated with:
+
+`py Scripts/build_course.py Courses/software-engineering.yml`
+
+The generated PDF is stored in the `output` folder.
+
+The layouts and FHTW theme were tested successfully in the generated PDF.
 ## Decisions in UI Server
 
 **Decision:** Use only Python standard libraries for the UI server (`http.server` + HTML rendering).
